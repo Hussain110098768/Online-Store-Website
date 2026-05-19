@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Northline Store</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">N</span><span>Northline Store</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <div class="nav-menu" id="nav-menu"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="deals.html">Deals</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Contact</p>
+      <h1>Questions, orders, or support requests.</h1>
+      <p>Fill out the form and it will open Gmail with your message ready to send.</p>
+    </section>
+
+    <section class="section contact-layout">
+      <div class="contact-panel">
+        <h2>Store contact info</h2>
+        <p><strong>Email:</strong> support@northlinestore.example</p>
+        <p><strong>Phone:</strong> +1 555 018 4432</p>
+        <p><strong>Address:</strong> 45 Market Avenue, New York, NY</p>
+        <p><strong>Hours:</strong> Monday to Saturday, 9:00 AM to 7:00 PM</p>
+        <div class="social-stack">
+          <a href="https://instagram.com/northlinestore" target="_blank">Instagram: @northlinestore</a>
+          <a href="https://facebook.com/northlinestore" target="_blank">Facebook: /northlinestore</a>
+          <a href="https://x.com/northlinestore" target="_blank">X: @northlinestore</a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option>Product question</option>
+          <option>Order support</option>
+          <option>Return request</option>
+          <option>Business inquiry</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Write your message here" required></textarea>
+        <button class="button button-primary" type="submit">Open Gmail to Send</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><h2>Northline Store</h2><p>Email: support@northlinestore.example | Phone: +1 555 018 4432</p><p>Office: 45 Market Avenue, New York, NY</p></div>
+    <div class="footer-links"><a href="https://instagram.com/northlinestore" target="_blank">Instagram</a><a href="https://facebook.com/northlinestore" target="_blank">Facebook</a><a href="https://x.com/northlinestore" target="_blank">X</a><a href="shop.html">Shop</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
